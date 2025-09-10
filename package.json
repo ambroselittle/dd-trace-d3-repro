@@ -1,0 +1,17 @@
+{
+  "name": "dd-trace-d3-repro",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "works": "node test.js",
+    "fails": "NODE_OPTIONS=\"--import dd-trace/register.js\" node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "d3-format": "^3.1.0",
+    "dd-trace": "^5.67.0"
+  }
+}
